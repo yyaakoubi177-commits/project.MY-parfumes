@@ -1,0 +1,399 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Parfumes | Luxury Fragrances for Men & Women</title>
+  <meta name="description" content="Discover high-quality perfumes at My Parfumes. Exclusive fragrance collection from Morocco.">
+  <meta name="author" content="yahya yaakoubi">
+  <link rel="icon" type="image/jpeg" href="logo.jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="loader">
+    <div class="loader-logo-wrap">
+      <img src="logo.jpg" alt="My Parfumes" class="loader-logo-img">
+    </div>
+  </div>
+
+  <header id="header">
+    <div class="nav-wrapper">
+      <a href="#" class="logo">
+        <img src="logo.jpg" alt="My Parfumes Logo" class="logo-img">
+        <div class="logo-text">
+          <span class="logo-main">My Parfumes</span>
+          <span class="logo-sub">✦ Luxury Fragrance ✦</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#hero">Home</a>
+        <a href="#women">Women</a>
+        <a href="#men">Men</a>
+        <a href="#order">Order</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#hero" class="mobile-link">Home</a>
+      <a href="#women" class="mobile-link">Women</a>
+      <a href="#men" class="mobile-link">Men</a>
+      <a href="#order" class="mobile-link">Order</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+  </header>
+
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">✦ Exclusive Collection 2025 ✦</p>
+      <h1 class="hero-title">Your Signature<br><em>Scent Awaits</em></h1>
+      <p class="hero-sub">Rare ingredients. Timeless craftsmanship.<br>Fragrances that tell your story — from Morocco, to the world.</p>
+      <div class="hero-cta">
+        <a href="#women" class="btn btn-gold">Women's Collection</a>
+        <a href="#men" class="btn btn-outline">Men's Collection</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <div class="section-divider">
+    <span>✦</span><div class="divider-line"></div>
+    <span>Crafted for the Discerning</span>
+    <div class="divider-line"></div><span>✦</span>
+  </div>
+
+ <!-- MEN — 9 real images -->
+  <section id="men" class="collection-section men-section">
+    <div class="collection-header">
+      <span class="section-tag">Collection</span>
+      <h2 class="section-title">Men's<br><em>Fragrances</em></h2>
+      <p class="section-desc">Bold woods, smoky accords, and fresh citrus — each duo pairs an iconic fragrance with our exclusive My Parfumes Signature concentrate.</p>
+    </div>
+    <div class="products-grid">
+
+      <article class="product-card" data-id="m1">
+        <div class="card-image-wrap">
+          <img src="img1.jpg" alt="Ultra Male + Signature">
+          <div class="card-badge">New</div>
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Men · Fresh · Spicy</span>
+          <h3 class="card-name">Ultra Male + Signature</h3>
+          <p class="card-notes">Jean Paul Gaultier's Ultra Male — lavender, vanilla, pear — paired with our exclusive golden Signature concentrate.</p>
+          <div class="price-tiers"><span class="tier">20ml — <b>20dh</b></span><span class="tier">30ml — <b>30dh</b></span><span class="tier">50ml — <b>50dh</b></span></div>
+          <button class="btn-order-card" onclick="openOrder('m1')">Order Now</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="m2">
+        <div class="card-image-wrap">
+          <img src="img2.jpg" alt="Tobacco Vanille + Signature">
+          <div class="card-badge bestseller">Best Seller</div>
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Men · Oriental · Woody</span>
+          <h3 class="card-name">Tobacco Vanille + Signature</h3>
+          <p class="card-notes">Tom Ford's legendary Tobacco Vanille — warm tobacco, vanilla, tonka bean — a seductive rich duo for cold evenings.</p>
+          <div class="price-tiers"><span class="tier">20ml — <b>20dh</b></span><span class="tier">30ml — <b>30dh</b></span><span class="tier">50ml — <b>50dh</b></span></div>
+          <button class="btn-order-card" onclick="openOrder('m2')">Order Now</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="m3">
+        <div class="card-image-wrap">
+          <img src="img3.jpg" alt="Le Beau Paradise Garden + Signature">
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Men · Floral · Tropical</span>
+          <h3 class="card-name">Le Beau Paradise Garden + Signature</h3>
+          <p class="card-notes">A lush tropical escape — exotic flowers and fresh coconut water — in the stunning green Paradise Garden flacon.</p>
+          <div class="price-tiers"><span class="tier">20ml — <b>20dh</b></span><span class="tier">30ml — <b>30dh</b></span><span class="tier">50ml — <b>50dh</b></span></div>
+          <button class="btn-order-card" onclick="openOrder('m3')">Order Now</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="m4">
+        <div class="card-image-wrap">
+          <img src="img4.jpg" alt="Stronger With You Absolutely + Signature">
+          <div class="card-badge limited">Limited</div>
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Men · Amber · Intense</span>
+          <h3 class="card-name">Stronger With You Absolutely + Signature</h3>
+          <p class="card-notes">Armani's most intense version — burnt caramel, amber wood, vanilla — an unforgettable statement of power and seduction.</p>
+          <div class="price-tiers"><span class="tier">20ml — <b>20dh</b></span><span class="tier">30ml — <b>30dh</b></span><span class="tier">50ml — <b>50dh</b></span></div>
+          <button class="btn-order-card" onclick="openOrder('m4')">Order Now</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="m5">
+        <div class="card-image-wrap">
+          <img src="img5.jpg" alt="1 Million + Signature">
+          <div class="card-badge bestseller">Best Seller</div>
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Men · Spicy · Leather</span>
+          <h3 class="card-name">1 Million + Signature</h3>
+          <p class="card-notes">Paco Rabanne's iconic gold brick — grapefruit, cinnamon, leather — paired with our rich Signature for a bold character.</p>
+          <div class="price-tiers"><span class="tier">20ml — <b>20dh</b></span><span class="tier">30ml — <b>30dh</b></span><span class="tier">50ml — <b>50dh</b></span></div>
+          <button class="btn-order-card" onclick="openOrder('m5')">Order Now</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="m6">
+        <div class="card-image-wrap">
+          <img src="img6.jpg" alt="Stronger With You + Signature">
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Men · Warm · Spicy</span>
+          <h3 class="card-name">Stronger With You + Signature</h3>
+          <p class="card-notes">Armani's warm, sweet and spicy masterpiece — chestnut, sage, cardamom — a confident fragrance for the bold man.</p>
+          <div class="price-tiers"><span class="tier">20ml — <b>20dh</b></span><span class="tier">30ml — <b>30dh</b></span><span class="tier">50ml — <b>50dh</b></span></div>
+          <button class="btn-order-card" onclick="openOrder('m6')">Order Now</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="m7">
+        <div class="card-image-wrap">
+          <img src="img7.jpg" alt="Le Beau + Signature">
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Men · Aquatic · Woody</span>
+          <h3 class="card-name">Le Beau + Signature</h3>
+          <p class="card-notes">Jean Paul Gaultier Le Beau — coconut, sandalwood, fresh notes — in its glittering blue bottle alongside our Signature.</p>
+          <div class="price-tiers"><span class="tier">20ml — <b>20dh</b></span><span class="tier">30ml — <b>30dh</b></span><span class="tier">50ml — <b>50dh</b></span></div>
+          <button class="btn-order-card" onclick="openOrder('m7')">Order Now</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="m8">
+        <div class="card-image-wrap">
+          <img src="img8.jpg" alt="Ultra Male Noir + Signature">
+          <div class="card-badge">New</div>
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Men · Intense · Dark</span>
+          <h3 class="card-name">Ultra Male Noir + Signature</h3>
+          <p class="card-notes">The darker, more intense Ultra Male — deeper freshness and smoky power — in a sleek matte black flacon with golden details.</p>
+          <div class="price-tiers"><span class="tier">20ml — <b>20dh</b></span><span class="tier">30ml — <b>30dh</b></span><span class="tier">50ml — <b>50dh</b></span></div>
+          <button class="btn-order-card" onclick="openOrder('m8')">Order Now</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="m9">
+        <div class="card-image-wrap">
+          <img src="img9.jpg" alt="Le Male + Signature">
+          <div class="card-badge bestseller">Best Seller</div>
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Men · Classic · Musky</span>
+          <h3 class="card-name">Le Male + Signature</h3>
+          <p class="card-notes">The legendary Jean Paul Gaultier Le Male — mint, lavender, vanilla — alongside our rich Moroccan Signature concentrate.</p>
+          <div class="price-tiers"><span class="tier">20ml — <b>20dh</b></span><span class="tier">30ml — <b>30dh</b></span><span class="tier">50ml — <b>50dh</b></span></div>
+          <button class="btn-order-card" onclick="openOrder('m9')">Order Now</button>
+        </div>
+      </article>
+
+    </div>
+  </section>
+   <!-- WOMEN -->
+  <section id="women" class="collection-section women-section">
+    <div class="collection-header">
+      <span class="section-tag">Collection</span>
+      <h2 class="section-title">Women's<br><em>Fragrances</em></h2>
+      <p class="section-desc">Delicate florals, warm musks, and enchanting orientals crafted for the modern woman who leaves an impression.</p>
+    </div>
+    <div class="products-grid">
+      <article class="product-card" data-id="w1">
+        <div class="card-image-wrap">
+          <div class="image-placeholder"><div class="placeholder-inner"><span class="placeholder-icon">🌸</span><span class="placeholder-text"><img src="img10.png" alt=""></span><span class="placeholder-dim">500 × 600 px</span></div></div>
+          <div class="card-badge">new</div>
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Women's  . Sweet · Woody · Amber</span>
+          <h3 class="card-name">Baccarat Rouge 540 + Signature</h3>
+          <p class="card-notes">Maison Francis Kurkdjian’s Baccarat Rouge 540 — saffron, jasmine, amberwood — paired with our exclusive golden Signature concentrate.</p>
+          <div class="price-tiers"><span class="tier">20ml — <b>20dh</b></span><span class="tier">30ml — <b>30dh</b></span><span class="tier">50ml — <b>50dh</b></span></div>
+          <button class="btn-order-card" onclick="openOrder('w1')">Order Now</button>
+        </div>
+      </article>
+      <article class="product-card" data-id="w2">
+        <div class="card-image-wrap">
+          <div class="image-placeholder"><div class="placeholder-inner"><span class="placeholder-icon">🌹</span><span class="placeholder-text"> </span><span class="placeholder-dim">500 × 600 px</span></div></div>
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Women · Floral · Fruity · Elegant</span>
+          <h3 class="card-name">Sì Armani + Signature Blend</h3>
+          <p class="card-notes"> Giorgio Armani Sì — blackcurrant nectar, rose de mai, freesia — paired with our exclusive golden Signature concentrate.</p>
+          <div class="price-tiers"><span class="tier">20ml — <b>20dh</b></span><span class="tier">30ml — <b>30dh</b></span><span class="tier">50ml — <b>50dh</b></span></div>
+          <button class="btn-order-card" onclick="openOrder('w2')">Order Now</button>
+        </div>
+      </article>
+      <article class="product-card" data-id="w3">
+        <div class="card-image-wrap">
+          <div class="image-placeholder"><div class="placeholder-inner"><span class="placeholder-icon">🌺</span><span class="placeholder-text"> </span><span class="placeholder-dim">500 × 600 px</span></div></div>
+          <div class="card-badge bestseller">Best Seller</div>
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Women · Floral · Fruity · Luxury </span>
+          <h3 class="card-name">Dior J'adore Eau de Parfum + Signature Blend </h3>
+          <p class="card-notes">Dior J’adore — ylang-ylang, jasmine sambac, damask rose — paired with our exclusive golden Signature concentrate. </p>
+          <div class="price-tiers"><span class="tier">20ml — <b>20dh</b></span><span class="tier">30ml — <b>30dh</b></span><span class="tier">50ml — <b>50dh</b></span></div>
+          <button class="btn-order-card" onclick="openOrder('w3')">Order Now</button>
+        </div>
+      </article>
+      <article class="product-card" data-id="w4">
+        <div class="card-image-wrap">
+          <div class="image-placeholder"><div class="placeholder-inner"><span class="placeholder-icon">🌷</span><span class="placeholder-text"></span><span class="placeholder-dim">500 × 600 px</span></div></div>
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Women · Sweet · Floral · Gourmand</span>
+          <h3 class="card-name">Jean Paul Gaultier Scandal Eau de Parfum + Signature Blend</h3>
+          <p class="card-notes">Jean Paul Gaultier Scandal — blood orange, honey, gardenia — paired with our exclusive golden Signature concentrate. </p>
+          <div class="price-tiers"><span class="tier">20ml — <b>20dh</b></span><span class="tier">30ml — <b>30dh</b></span><span class="tier">50ml — <b>50dh</b></span></div>
+          <button class="btn-order-card" onclick="openOrder('w4')">Order Now</button>
+        </div>
+      </article>
+      <article class="product-card" data-id="w5">
+        <div class="card-image-wrap">
+          <div class="image-placeholder"><div class="placeholder-inner"><span class="placeholder-icon">🌿</span><span class="placeholder-text"> </span><span class="placeholder-dim">500 × 600 px</span></div></div>
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Women · Floral · Fresh · Bold Elegant</span>
+          <h3 class="card-name"> Yves Saint Laurent Libre + Signature Blend</h3>
+          <p class="card-notes"> YSL Libre Eau de Parfum — lavender essence, orange blossom, neroli, vanilla musk —
+a bold feminine signature that blends French floral elegance with modern sensual freshness.</p>
+          <div class="price-tiers"><span class="tier">20ml — <b>20dh</b></span><span class="tier">30ml — <b>30dh</b></span><span class="tier">50ml — <b>50dh</b></span></div>
+          <button class="btn-order-card" onclick="openOrder('w5')">Order Now</button>
+        </div>
+      </article>
+      <article class="product-card" data-id="w6">
+        <div class="card-image-wrap">
+          <div class="image-placeholder"><div class="placeholder-inner"><span class="placeholder-icon">💐</span><span class="placeholder-text"> </span><span class="placeholder-dim">500 × 600 px</span></div></div>
+          <div class="card-badge limited">Limited</div>
+        </div>
+        <div class="card-body">
+          <span class="card-tag"> Women · Floral · Chypre · Elegant Timeless</span>
+          <h3 class="card-name"> Chanel Coco Mademoiselle + Signature Blend</h3>
+          <p class="card-notes"> Chanel Coco Mademoiselle Eau de Parfum — orange, patchouli, jasmine, rose, vanilla —
+a refined feminine signature that combines fresh citrus brightness with deep elegant sensuality and Parisian luxury.</p>
+          <div class="price-tiers"><span class="tier">20ml — <b>20dh</b></span><span class="tier">30ml — <b>30dh</b></span><span class="tier">50ml — <b>50dh</b></span></div>
+          <button class="btn-order-card" onclick="openOrder('w6')">Order Now</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <div class="mid-banner">
+    <div class="mid-banner-content">
+      <p class="banner-quote">"A perfume is like a piece of clothing, a message, a way of presenting oneself."</p>
+      <span class="banner-author">— Laure Adler</span>
+    </div>
+  </div>
+
+
+  <!-- ORDER -->
+  <section id="order" class="order-section">
+    <div class="order-wrapper">
+      <div class="order-left">
+        <span class="section-tag">Place an Order</span>
+        <h2 class="section-title">Ready to<br><em>Order?</em></h2>
+        <p class="order-desc">Fill in the form and we'll get back to you within 24 hours to confirm your order and arrange delivery anywhere in Morocco.</p>
+        <ul class="order-perks">
+          <li><span class="perk-icon">✦</span> Fast delivery across Morocco</li>
+          <li><span class="perk-icon">✦</span> Secure &amp; discreet packaging</li>
+          <li><span class="perk-icon">✦</span> Original &amp; authentic products</li>
+          <li><span class="perk-icon">✦</span> Satisfaction guaranteed</li>
+        </ul>
+      </div>
+      <div class="order-right">
+        <div class="order-form-card">
+          <h3 class="form-title">Order Form</h3>
+          <div class="form-group"><label for="f-name">Full Name *</label><input type="text" id="f-name" placeholder="Your full name"></div>
+          <div class="form-group"><label for="f-phone">Phone Number *</label><input type="tel" id="f-phone" placeholder="+212 6XX XXX XXX"></div>
+          <div class="form-group"><label for="f-city">City *</label><input type="text" id="f-city" placeholder="Your city"></div>
+          <div class="form-group"><label for="f-product">Perfume Name *</label><input type="text" id="f-product" placeholder="Which fragrance are you ordering?"></div>
+          <div class="form-group">
+            <label for="f-size">Size &amp; Price</label>
+            <select id="f-size">
+              <option value="20ml — 20dh">20ml — 20dh</option>
+              <option value="30ml — 30dh">30ml — 30dh</option>
+              <option value="50ml — 50dh">50ml — 50dh</option>
+            </select>
+          </div>
+          <div class="form-group"><label for="f-qty">Quantity</label><input type="number" id="f-qty" placeholder="1" min="1"></div>
+          <div class="form-group"><label for="f-notes">Notes (optional)</label><textarea id="f-notes" rows="3" placeholder="Any special requests..."></textarea></div>
+          <button class="btn btn-gold full-width" onclick="submitOrder()">Place My Order ✦</button>
+          <p class="form-note">* We'll confirm via WhatsApp or phone call.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact-section">
+    <div class="contact-wrapper">
+      <span class="section-tag">Get in Touch</span>
+      <h2 class="section-title centered">Contact <em>Us</em></h2>
+      <p class="contact-sub centered">We're here to help you find your perfect scent or answer any questions.</p>
+      <div class="contact-cards">
+        <div class="contact-card"><div class="contact-icon">📞</div><h4>Phone &amp; WhatsApp</h4><p>+212777633464</p><a href="tel:+212777633464" class="contact-link">Call Us</a></div>
+        <div class="contact-card"><div class="contact-icon">💬</div><h4>WhatsApp</h4><p>Chat with us anytime</p><a href="https://wa.me/212777633464" target="_blank" class="contact-link">Open WhatsApp</a></div>
+        <div class="contact-card"><div class="contact-icon">📸</div><h4>Instagram</h4><p>@my_parfumes0</p><a href="https://instagram.com/my_parfumes0" target="_blank" class="contact-link">Follow Us</a></div>
+        <div class="contact-card"><div class="contact-icon">✉️</div><h4>Email</h4><p>contact@myparfumes.com</p><a href="mailto:contact@myparfumes.com" class="contact-link">Send Email</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="logo.jpg" alt="My Parfumes" class="footer-logo-img">
+        <div>
+          <span class="footer-logo-text">My Parfumes</span>
+          <span class="footer-tagline">✦ Luxury &amp; Unique Fragrances ✦</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#hero">Home</a><a href="#women">Women</a><a href="#men">Men</a><a href="#order">Order</a><a href="#contact">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 My Parfumes — All rights reserved.</p>
+      <p>Crafted with ✦ by <a href="#">Yahya Yaakoubi</a></p>
+    </div>
+  </footer>
+
+  <!-- MODAL -->
+  <div id="orderModal" class="modal-overlay" onclick="closeModal(event)">
+    <div class="modal-box">
+      <button class="modal-close" onclick="document.getElementById('orderModal').classList.remove('active'); document.body.style.overflow='';">✕</button>
+      <h3 class="modal-title">Quick Order</h3>
+      <p class="modal-sub" id="modalProductRef"></p>
+      <div class="form-group"><label for="m-name">Your Name</label><input type="text" id="m-name" placeholder="Full name"></div>
+      <div class="form-group"><label for="m-phone">Phone / WhatsApp</label><input type="tel" id="m-phone" placeholder="+212 6XX XXX XXX"></div>
+      <div class="form-group">
+        <label for="m-size">Size &amp; Price</label>
+        <select id="m-size">
+          <option value="20ml — 20dh">20ml — 20dh</option>
+          <option value="30ml — 30dh">30ml — 30dh</option>
+          <option value="50ml — 50dh">50ml — 50dh</option>
+        </select>
+      </div>
+      <button class="btn btn-gold full-width" onclick="confirmQuickOrder()">Confirm Order ✦</button>
+    </div>
+  </div>
+
+  <div id="toast" class="toast">✦ Your order has been received! We'll contact you soon.</div>
+  <script src="script.js"></script>
+</body>
+</html>
